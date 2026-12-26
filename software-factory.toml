@@ -1,0 +1,12 @@
+# This repo's settings for the software factory.
+
+[protected_files]
+# The files that hold this repo's checks or their settings. A run that changes one has
+# to give a reason. Add the project's others, such as its linter's config. An entry
+# that ends in / covers every file under that folder.
+paths = [
+    "Makefile",
+    ".github/workflows/checks.yml",
+    ".claude/settings.json",
+    "software-factory.toml",
+]
